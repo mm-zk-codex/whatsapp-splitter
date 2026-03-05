@@ -1,0 +1,15 @@
+{
+  "tokens": {
+    "bot1-secret-token": {
+      "name": "Bot 1",
+      "webhook": "http://localhost:3001/webhook",
+      "groups": ["120363xxxxx@g.us"]
+    },
+    "bot2-secret-token": {
+      "name": "Bot 2",
+      "webhook": "http://localhost:3002/webhook",
+      "groups": ["120363yyyyy@g.us"]
+    }
+  },
+  "port": 3000
+}

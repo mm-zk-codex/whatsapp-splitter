@@ -1,0 +1,14 @@
+{
+  "name": "whatsapp-splitter",
+  "version": "1.0.0",
+  "description": "Routes a single WhatsApp account to multiple bots via token-based routing",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.16",
+    "express": "^4.21.2",
+    "pino": "^9.6.0"
+  }
+}
